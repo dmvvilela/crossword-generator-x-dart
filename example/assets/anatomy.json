@@ -1,0 +1,93 @@
+[
+  {
+    "clue": "Sua função primária é o fornecimentos de água, íons e nutrientes para o corpo.",
+    "answer": "digestório",
+    "direction": "down",
+    "x": 2,
+    "y": 1
+  },
+  {
+    "clue": "Envolvido na coordenação e regulação das funções corporais através de secreções denominadas hormônios.",
+    "answer": "endócrino",
+    "direction": "across",
+    "x": 2,
+    "y": 4
+  },
+  {
+    "clue": "Formado por estruturas especializadas na recepção de estímulos externos e do interior do corpo.",
+    "answer": "sensorial",
+    "direction": "down",
+    "x": 15,
+    "y": 2
+  },
+  {
+    "clue": "Produz, mantém e distribui linfócitos que são essenciais para a defesa do organismo.",
+    "answer": "linfático",
+    "direction": "across",
+    "x": 1,
+    "y": 12
+  },
+  {
+    "clue": "Tem a função de defender o organismo contra invasores (bactérias, vírus, fungos), tecidos ou órgãos transplantados e mesmo simples moléculas que podem ser reconhecidos pelo organismo como agentes agressores.",
+    "answer": "imune",
+    "direction": "down",
+    "x": 8,
+    "y": 4
+  },
+  {
+    "clue": "Formado por uma ampla rede de tubos de diferentes tipos e calibres que põem em comunicação todas as partes do corpo e nos quais circula o sangue, que é movido pelas contrações rítmicas do coração.",
+    "answer": "circulatório",
+    "direction": "across",
+    "x": 4,
+    "y": 6
+  },
+  {
+    "clue": "Além de dar sustentação ao corpo, protege os órgãos internos e fornece pontos de apoio para a fixação dos músculo.",
+    "answer": "esquelético",
+    "direction": "down",
+    "x": 11,
+    "y": 10
+  },
+  {
+    "clue": "Contém grande quantidade de filamentos citoplasmáticos de proteínas contráteis que lhes confere a capacidade de contração e distensão, possibilitando os movimentos corporais e das vísceras, além do bombeamento do sangue pelo sistema circulatório.",
+    "answer": "muscular",
+    "direction": "across",
+    "x": 6,
+    "y": 2
+  },
+  {
+    "clue": "Com duas propriedades fundamentais – irritabilidade e condutibilidade –, capacita o organismo a perceber as variações do meio (interno e externo), a difundir as modificações que essas variações produzem e a executar as respostas adequadas para que seja mantido o equilíbrio interno do corpo.",
+    "answer": "nervoso",
+    "direction": "across",
+    "x": 7,
+    "y": 8
+  },
+  {
+    "clue": "Produz, armazena, nutre e transporta as células reprodutoras funcionais masculinas e femininas, sendo responsável pela reprodução.",
+    "answer": "reprodutor",
+    "direction": "down",
+    "x": 9,
+    "y": 8
+  },
+  {
+    "clue": "Envolvido nas trocas gasosas entre o organismo dos animais e o meio externo.",
+    "answer": "respiratório",
+    "direction": "across",
+    "x": 4,
+    "y": 17
+  },
+  {
+    "clue": "Protege o corpo do ambiente externo, ajuda a manter constante a temperatura corporal e fornece informações sensitivas sobre o ambiente circundante, entre outras diversas funções.",
+    "answer": "tegumentar",
+    "direction": "across",
+    "x": 6,
+    "y": 14
+  },
+  {
+    "clue": "É responsável pela filtração do sangue, regulação do teor de água e sais minerais e eliminação de resíduos nitrogenados formados durante o metabolismo celular.",
+    "answer": "urinário",
+    "direction": "down",
+    "x": 13,
+    "y": 1
+  }
+]

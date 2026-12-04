@@ -1,0 +1,34 @@
+name: crossword_example
+description: Play and compose Portuguese crosswords with crossword_generator_x.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.10.0
+dependencies:
+  flutter:
+    sdk: flutter
+  crossword_generator_x:
+    path: ..
+  characters: ^1.4.0
+  material_ui: ^1.1.0
+  shared_preferences: ^2.5.4
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/football.json
+    - assets/anatomy.json
+    - assets/fonts/DMSans-LICENSE.txt
+    - assets/fonts/DMSerifText-LICENSE.txt
+  fonts:
+    - family: DM Serif Text
+      fonts:
+        - asset: assets/fonts/DMSerifText-Regular.ttf
+    - family: DM Sans
+      fonts:
+        - asset: assets/fonts/DMSans.ttf

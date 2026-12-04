@@ -1,0 +1,17 @@
+.dart_tool/
+build/
+.idea/
+.DS_Store
+pubspec.lock
+test/
+example/.dart_tool/
+example/build/
+example/.idea/
+example/ios/Pods/
+example/ios/.symlinks/
+example/ios/Flutter/ephemeral/
+example/ios/Flutter/Generated.xcconfig
+example/ios/Flutter/flutter_export_environment.sh
+example/android/.gradle/
+example/android/local.properties
+example/.flutter-plugins-dependencies
